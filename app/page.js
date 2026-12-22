@@ -1,5 +1,6 @@
 import Link from "next/link";
-import GuySidebar from "../components/GuySidebar";
+// Sidebar temporarily disabled
+// import GuySidebar from "../components/GuySidebar";
 import NineBox from "../components/NineBox";
 import PortfolioSlideshow from "../components/PortfolioSlideshow";
 import ScrollDirection from "../components/ScrollDirection";
@@ -50,9 +51,11 @@ export default function Home() {
         </div>
       </nav>
       <div className="PageGrid">
+        {/* Sidebar temporarily disabled
         <div className="Sidebar">
           <GuySidebar />
         </div>
+        */}
         <div className="FrontPage">
           <div className="Sun" />
           <div className="Clouds" />
@@ -98,9 +101,9 @@ export default function Home() {
               <h1 className="Title">Skills</h1>
               <div className="SkillsList">
                 <p className="SkillRow">
-                  <span className="SkillCategory">Technical:</span> Java,
-                  JavaFX, Python, TypeScript w/ React, Godot (GD Script, GL
-                  Shading Language), Lean
+                  <span className="SkillCategory">Technical:</span> C++, Java,
+                  Python, TypeScript w/ React, OpenGL, JavaFX, Godot (GD
+                  Script), Lean
                 </p>
                 <p className="SkillRow">
                   <span className="SkillCategory">Artistic:</span> Adobe
@@ -117,9 +120,9 @@ export default function Home() {
               <h1 className="Title">Experience</h1>
               <div className="StatsRow">
                 <div className="StatItem">
-                  <span className="StatNumber">3 YEARS</span>
+                  <span className="StatNumber">HEAD TA</span>
                   <span className="StatLabel">
-                    of Game Development and Engine Experience
+                    of undergraduate + graduate student 2D Game Engines course
                   </span>
                 </div>
                 <div className="StatItem">

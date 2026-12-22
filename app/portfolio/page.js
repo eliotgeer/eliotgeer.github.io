@@ -138,9 +138,46 @@ export default function Portfolio() {
           </div>
         </NineBox>
         <NineBox id="research-marketing">
-          <h1 className="Title">Marketing + 2D Design</h1>
+          <h1 className="Title">2D Design</h1>
           <div className="ProjectList">
-            <ProjectCard image="/assets/MITMH.PNG" title="MIT Mystery Hunt">
+            <ProjectCard
+              image="/assets/MITMH.PNG"
+              title="MIT Mystery Hunt (2027)"
+            >
+              <p>
+                © Developed posters and event assets in Maya, Photoshop, Adobe
+                Illustrator, Aseprite, and Autodesk Sketchbook
+              </p>
+              <img
+                className="DetailImage"
+                src="/assets/MITMPosterQR.png"
+                alt="MIT Mystery Hunt"
+              />
+              <p>© Promotional poster for MIT campus display</p>
+              <p>© Created in Autodesk Sketchbook</p>
+              <p className="SeeMore">
+                <a
+                  href="https://mitmh2027.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  ~ Event Site ~
+                </a>
+              </p>
+              <p className="SeeMore">
+                <a
+                  href="https://en.wikipedia.org/wiki/MIT_Mystery_Hunt"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  ~ Event Background ~
+                </a>
+              </p>
+            </ProjectCard>
+            <ProjectCard
+              image="/assets/MITMH.PNG"
+              title="MIT Mystery Heist (2025)"
+            >
               <img
                 className="DetailImage"
                 src="/assets/MysteryHeist.JPG"

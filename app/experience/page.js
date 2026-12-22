@@ -129,7 +129,7 @@ export default function Experience() {
               </p>
               <p>© Managed course logistics, course website, and lecture materials in addition to standard TA procedures {"(grading, student support)"}</p>
               <p>
-                © Conceptualized and introduced a new assignment to the existing course
+                © Conceptualized and introduced a new assignment to existing course
                 curriculum
               </p>
               <p>

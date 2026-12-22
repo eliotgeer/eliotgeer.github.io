@@ -456,122 +456,78 @@ img,
 }
 
 /* BACKGROUND LAYERS */
+/* Each layer is a static, full-viewport image. As the page scrolls, the next
+   layer is wiped in from top to bottom with clip-path, which is composited and
+   avoids the layout-driven jitter of animating bottom/background-position. */
 .BG {
   position: fixed;
-  left: 0;
-  width: 100%;
-  height: 100vh;
+  inset: 0;
   background-repeat: no-repeat;
-  background-position: 0 0;
-  background-size: 100% auto;
-  bottom: -100%;
+  background-position: center bottom;
+  background-size: cover;
+  clip-path: inset(0 0 100% 0);
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+  animation-timeline: scroll();
 }
 .BG1 {
   background-image: url(/assets/BG1.png);
   z-index: -6;
-  animation: bg1-rise ease-in;
-  animation-timeline: scroll();
+  animation-name: bg1-wipe;
 }
 .BG2 {
   background-image: url(/assets/BG2.png);
   z-index: -5;
-  animation: bg2-rise ease-in;
-  animation-timeline: scroll();
+  animation-name: bg2-wipe;
 }
 .BG3 {
   background-image: url(/assets/BG3.png);
   z-index: -4;
-  animation: bg3-rise ease-in;
-  animation-timeline: scroll();
+  animation-name: bg3-wipe;
 }
 .BG4 {
   background-image: url(/assets/BG4.png);
   z-index: -3;
-  animation: bg4-rise ease-in;
-  animation-timeline: scroll();
+  animation-name: bg4-wipe;
 }
-@keyframes bg1-rise {
-  0% {
-    bottom: -100%;
-    background-position-y: 0;
-  }
+@keyframes bg1-wipe {
+  0%,
   5% {
-    bottom: -100%;
-    background-position-y: 0;
+    clip-path: inset(0 0 100% 0);
   }
-  20% {
-    bottom: 0%;
-    background-position-y: 0;
-  }
-  35% {
-    bottom: 0%;
-    background-position-y: -25vw;
-  }
+  20%,
   100% {
-    bottom: 0%;
-    background-position-y: -25vw;
+    clip-path: inset(0 0 0 0);
   }
 }
-@keyframes bg2-rise {
-  0% {
-    bottom: -100%;
-    background-position-y: 0;
-  }
+@keyframes bg2-wipe {
+  0%,
   25% {
-    bottom: -100%;
-    background-position-y: 0;
+    clip-path: inset(0 0 100% 0);
   }
-  40% {
-    bottom: 0%;
-    background-position-y: 0;
-  }
-  55% {
-    bottom: 0%;
-    background-position-y: -25vw;
-  }
+  40%,
   100% {
-    bottom: 0%;
-    background-position-y: -25vw;
+    clip-path: inset(0 0 0 0);
   }
 }
-@keyframes bg3-rise {
-  0% {
-    bottom: -100%;
-    background-position-y: 0;
-  }
+@keyframes bg3-wipe {
+  0%,
   50% {
-    bottom: -100%;
-    background-position-y: 0;
+    clip-path: inset(0 0 100% 0);
   }
-  65% {
-    bottom: 0%;
-    background-position-y: 0;
-  }
-  80% {
-    bottom: 0%;
-    background-position-y: -25vw;
-  }
+  65%,
   100% {
-    bottom: 0%;
-    background-position-y: -25vw;
+    clip-path: inset(0 0 0 0);
   }
 }
-@keyframes bg4-rise {
-  0% {
-    bottom: -100%;
-    background-position-y: 0;
-  }
+@keyframes bg4-wipe {
+  0%,
   75% {
-    bottom: -100%;
-    background-position-y: 0;
+    clip-path: inset(0 0 100% 0);
   }
-  90% {
-    bottom: 0%;
-    background-position-y: 0;
-  }
+  90%,
   100% {
-    bottom: 0%;
-    background-position-y: -25vw;
+    clip-path: inset(0 0 0 0);
   }
 }
 
@@ -662,7 +618,9 @@ body.ScrollingUp .MenuBar .ReducedMotionLabel {
 /* MENU */
 :root {
   --menu-w: clamp(min(140vh, 400vw), 100vw, 100vw);
-  --sidebar-w: clamp(min(10vh, 14vw), 10vw, 10vw);
+  /* Sidebar temporarily disabled; restore to re-enable */
+  /* --sidebar-w: clamp(min(10vh, 14vw), 10vw, 10vw); */
+  --sidebar-w: 0px;
 }
 .Menu {
   position: fixed;
