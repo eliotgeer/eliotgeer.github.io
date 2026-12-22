@@ -33,6 +33,15 @@ p {
   margin-top: 0.335em;
   margin-bottom: 0.335em;
 }
+.Subtitle {
+  font-size: clamp(2.2rem, 1.4rem + 4.6vw, 4.4rem);
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: underline;
+  text-align: center;
+  margin-top: 0.6em;
+  margin-bottom: 0.3em;
+}
 .FrontPage > .Title {
   margin-top: calc(var(--menu-w) * 0.08);
   margin-bottom: 0.5em;
@@ -308,6 +317,18 @@ img,
   margin: clamp(10px, 1.5vw, 20px) auto 0;
   border-radius: 10px;
 }
+.ImageRow {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(8px, 1.5vw, 20px);
+  max-width: 675px;
+  margin: clamp(10px, 1.5vw, 20px) auto 0;
+}
+.ImageRow .DetailImage {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0;
+}
 .VideoEmbed {
   position: relative;
   width: 100%;
@@ -421,10 +442,9 @@ img,
 .SeeMore a {
   color: #ffffff;
   text-decoration: none;
-  font-size: clamp(1.7rem, 4.2vw, 2.5rem);
-}
-.FrontPage .SeeMore a {
-  font-size: clamp(3.4rem, 8.4vw, 5rem);
+  font-weight: bold;
+  /* ~15% larger than the regular p font size */
+  font-size: clamp(2.2rem, 1.5rem + 3.9vw, 3.9rem);
 }
 .ContactLinks {
   display: flex;

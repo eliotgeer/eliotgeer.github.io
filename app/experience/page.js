@@ -78,6 +78,43 @@ export default function Experience() {
           <h1 className="Title">Leadership</h1>
           <div className="ProjectList">
             <ProjectCard
+              image="/assets/Brown.png"
+              title="CSCI1920N: 2D Game Engines (Head TA)"
+            >
+              <p>
+                © One of two primary lecturers of a student-taught and led
+                undergraduate + graduate student course
+              </p>
+              <p>
+                © Managed course logistics, course website, and lecture
+                materials in addition to standard TA procedures{" "}
+                {"(grading, student support)"}
+              </p>
+              <p>
+                © Conceptualized and introduced new "Wiz SWAP" assignment to
+                existing course curriculum, providing students hands-on
+                experience with peers' engines
+              </p>
+              <p className="SeeMore">
+                <a
+                  href="https://browncsci1950n.github.io/resources/assignments/wiz_swap.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  ~ See Wiz SWAP ~
+                </a>
+              </p>
+              <p className="SeeMore">
+                <a
+                  href="https://browncsci1950n.github.io"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  ~ See Course Website ~
+                </a>
+              </p>
+            </ProjectCard>
+            <ProjectCard
               image="/assets/bmr.png"
               title="Brown Music Review (Founder)"
             >
@@ -116,32 +153,6 @@ export default function Experience() {
                   rel="noopener noreferrer"
                 >
                   ~ See The Website! ~
-                </a>
-              </p>
-            </ProjectCard>
-            <ProjectCard
-              image="/assets/Brown.png"
-              title="CSCI1920N: 2D Game Engines (Head TA)"
-            >
-              <p>
-                © One of two primary lecturers of a student-taught and led
-                course
-              </p>
-              <p>© Managed course logistics, course website, and lecture materials in addition to standard TA procedures {"(grading, student support)"}</p>
-              <p>
-                © Conceptualized and introduced a new assignment to existing course
-                curriculum
-              </p>
-              <p>
-                © Contributed 100+ hours of work
-              </p>
-              <p className="SeeMore">
-                <a
-                  href="https://browncsci1950n.github.io"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  ~ See Course Website ~
                 </a>
               </p>
             </ProjectCard>

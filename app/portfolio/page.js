@@ -28,10 +28,7 @@ export default function Portfolio() {
               title="Bug Kid Game Dev"
             >
               <p>© An ongoing solo game development and marketing project</p>
-              <p>
-                © Created in Godot3D using a pixel-perfect color-snapped light
-                rendering pipeline
-              </p>
+              <h2 className="Subtitle">Marketing + Reach</h2>
               <div className="TweetRow" suppressHydrationWarning>
                 <div className="TweetItem">
                   <blockquote className="twitter-tweet">
@@ -58,8 +55,8 @@ export default function Portfolio() {
                 </div>
                 <div className="TweetItem">
                   <blockquote className="twitter-tweet">
-                    <p lang="qme" dir="ltr">
-                      🌜🌞🌛
+                    <p lang="en" dir="ltr">
+                      Nice catch! ✌️🦋
                       <a href="https://x.com/hashtag/pixelart?src=hash&amp;ref_src=twsrc%5Etfw">
                         #pixelart
                       </a>{" "}
@@ -69,13 +66,13 @@ export default function Portfolio() {
                       <a href="https://x.com/hashtag/indiegame?src=hash&amp;ref_src=twsrc%5Etfw">
                         #indiegame
                       </a>{" "}
-                      <a href="https://t.co/lfhYM2WOwh">
-                        pic.twitter.com/lfhYM2WOwh
+                      <a href="https://t.co/IPiUUfmgij">
+                        pic.twitter.com/IPiUUfmgij
                       </a>
                     </p>
                     &mdash; Bug Kid (@BugKidGameDev){" "}
-                    <a href="https://x.com/BugKidGameDev/status/2088188842759389279?ref_src=twsrc%5Etfw">
-                      August 14, 2026
+                    <a href="https://x.com/BugKidGameDev/status/2101371731159969800?ref_src=twsrc%5Etfw">
+                      September 19, 2026
                     </a>
                   </blockquote>
                 </div>
@@ -85,6 +82,86 @@ export default function Portfolio() {
                 src="https://platform.x.com/widgets.js"
                 strategy="lazyOnload"
               />
+              <p>
+                © Implemented dynamic day-night cycle and node-based NPC
+                scheduling systems, pixel-perfect 2D-illusion rendering in Godot
+                3D, custom orthographic framebuffer lighting
+              </p>
+              <h2 className="Subtitle">Rendering Pipeline</h2>
+              <img
+                className="DetailImage"
+                src="/assets/editorView.png"
+                alt="Editor View"
+              />
+              <p>3D Editor View</p>
+              <img
+                className="DetailImage"
+                src="/assets/renderedView.png"
+                alt="Game View"
+              />
+              <p>2D Game View</p>
+              <video
+                className="DetailImage"
+                controls
+                muted
+                loop
+                playsInline
+                preload="metadata"
+                aria-label="Bug Kid camera rotation demo"
+              >
+                <source src="/assets/camRotDemo.mov" type="video/mp4" />
+              </video>
+              <p>Camera Rotation Effect</p>
+              <video
+                className="DetailImage"
+                controls
+                muted
+                loop
+                playsInline
+                preload="metadata"
+                aria-label="Bug Kid 3d lighting demo"
+              >
+                <source src="/assets/3DLighting.mov" type="video/mp4" />
+              </video>
+              <p>3D Dynamic Lighting Effect</p>
+              <h2 className="Subtitle">NPC Scheduling</h2>
+              <video
+                className="DetailImage"
+                controls
+                muted
+                loop
+                playsInline
+                preload="metadata"
+                aria-label="Bug Kid NPC Scheduling Demo"
+              >
+                <source src="/assets/NPCSchedule.mov" type="video/mp4" />
+              </video>
+              <p>NPC Scheduling</p>
+              <p>
+                © NPC's react to the game's in-game clock using a time-point
+                scheduling system
+              </p>
+              <p>
+                © They can have different dialogue or behaviors depending on
+                their schedule and the time of day!
+              </p>
+              <div className="ImageRow">
+                <img
+                  className="DetailImage"
+                  src="/assets/ScheduleNodes.png"
+                  alt="Nodes"
+                />
+                <img
+                  className="DetailImage"
+                  src="/assets/EngineTools.png"
+                  alt="Nodes"
+                />
+              </div>
+              <p>Node-Based Design</p>
+              <p>
+                © Utilizes Godot's engine tool scripting for a custom in-engine
+                design pipeline
+              </p>
             </ProjectCard>
             <ProjectCard image="/assets/GitHappens.png" title="Git Happens">
               <p>
@@ -118,11 +195,53 @@ export default function Portfolio() {
                 © Developed an interactive, time-based cooking simulation by
                 applying custom game engine functionality
               </p>
+              <p className="SeeMore">
+                <a
+                  href="https://browncsci1950n.github.io/videos/CSCI1950N_Fall2025_FinalProjects.mp4"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  ~ See Demo ~
+                </a>
+              </p>
+            </ProjectCard>
+            <ProjectCard image="/assets/mip.png" title="mipmages">
+              <p>
+                © Implemented tangent-space normal mapping, realtime depth-based
+                fog, and instanced rendering in C++ with OpenGL
+              </p>
+              <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/zPgt44rmHqQ?si=rD4W2hSm0HSAfbqY&amp;start=10"
+                title="YouTube video player"
+                frameBorder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+              ></iframe>
+              <p className="SeeMore">
+                <a
+                  href="https://youtu.be/zPgt44rmHqQ?si=bFbc8IfAPY8xFVgB&t=10"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  ~ See Demo ~
+                </a>
+              </p>
             </ProjectCard>
             <ProjectCard
               image="/assets/LilyPadParkSequence.gif"
               title="LilyPad Park"
             >
+              <p>
+                © Conceptualized, designed, illustrated, and implemented an
+                original 2D game world with a project partner in Godot
+              </p>
+              <p>
+                © Created NPC dialogue and quest systems, menus, text boxes, and
+                UI
+              </p>
               <div className="ItchEmbed">
                 <iframe frameBorder="0" src="https://itch.io/embed/3877804">
                   <a href="https://eliotgeer.itch.io/lilypad-park">
@@ -130,9 +249,14 @@ export default function Portfolio() {
                   </a>
                 </iframe>
               </div>
-              <p>
-                © Conceptualized, designed, illustrated, and implemented an
-                original 2D game world with a project partner in Godot
+              <p className="SeeMore">
+                <a
+                  href="https://eliotgeer.itch.io/lilypad-park"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  ~ Play Demo ~
+                </a>
               </p>
             </ProjectCard>
           </div>
@@ -150,7 +274,7 @@ export default function Portfolio() {
               </p>
               <img
                 className="DetailImage"
-                src="/assets/MITMPosterQR.png"
+                src="/assets/MITMHPosterQR.png"
                 alt="MIT Mystery Hunt"
               />
               <p>© Promotional poster for MIT campus display</p>
